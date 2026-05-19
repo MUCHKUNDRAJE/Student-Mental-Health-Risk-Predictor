@@ -104,6 +104,7 @@ Top features by SHAP importance:
 | 4 | cgpa | 0.06 | Academic pressure has moderate effect |
 | 5 | age | 0.05 | Younger students slightly more at risk |
 
+![SHAP Explainability](images/shap.png)
 ---
 
 ## 🚀 Running the App
